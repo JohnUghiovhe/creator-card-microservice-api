@@ -5,8 +5,8 @@
   "main": "app.js",
   "type": "commonjs",
   "scripts": {
-    "start": "node app.js",
-    "dev": "nodemon --env-file=.env app.js"
+    "start": "node init && node app.js",
+    "dev": "node init && nodemon --env-file=.env app.js"
   },
   "dependencies": {
     "@app-core/errors": "file:core/errors",
